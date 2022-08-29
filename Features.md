@@ -10,11 +10,12 @@
 - Logged in users can edit their products' information
 - Logged in users can remove products from their shop
 
-## Cart
+## Purchases
 - Logged in users can view the products in their cart
 - Logged in users can add products to their cart
 - Logged in users can edit the products in their cart
 - Logged in users can delete the products in their cart
+- Logged in users can checkout their cart and view their purchase history
 
 ## Reviews
 - All users can view the reviews for a particular product
