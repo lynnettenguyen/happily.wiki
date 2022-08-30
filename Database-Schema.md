@@ -1,2 +1,2 @@
 ### Knotsy Database Schema
-![KnotsyDBSchema_3](https://user-images.githubusercontent.com/98368183/187470309-7d1a0149-ec67-4b85-be16-714dbc91d195.png)
+![KnotsyDBSchema_3](https://user-images.githubusercontent.com/98368183/187475661-3cfbfef4-02a0-48bd-be7f-710f202fbea3.png)
