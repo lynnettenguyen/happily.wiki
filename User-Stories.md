@@ -46,7 +46,7 @@
     - I would like to be able to delete my product.
       - So that I can remove products from my shop.
 
-## Cart
+## Cart/Purchases
 ### View Cart
 - As a logged in user, I want to be able to view the products in my cart.
   - When I am on the homepage:
@@ -70,6 +70,18 @@
   - When I click on my cart:
     - I would like to be able to delete a product in my cart.
       - So that I can remove products from my cart if I no longer wish to purchase them.
+
+### Purchase Products in Cart
+- As a logged in and authorized user, I want to be able to checkout products in my cart.
+  - When I click `checkout` in my cart:
+    - I would like to be able to purchases all the products in my cart.
+      - So that I can purchase products in my cart.
+
+### View Purchase History
+- As a logged in and authorized user, I want to be able to view my purchase history
+  - When I click `purchase history`:
+    - I would like to be able to view all the purchases I have made.
+      - So that I can review my purchases.
 
 ## Review
 ### View Product Reviews
