@@ -30,47 +30,50 @@
 ### Create New Product
 - As a logged in user, I want to be able to list new products.
   - When I am on the homepage:
-    - I would like to be able to click on `sell product` and be redirected to `/shop/products`.
-    - I would like to be able to enter my product's name, description, price, category, and discount via an add-product form.
+    - I would like to be able to click on `sell on Happily` and be redirected to `/shop`.
+    - I would like to be able to enter my product's name, description, price, and category via an add-product form.
       - So that I can list new products to sell.
 
 ### Edit Product
 - As a logged in and authorized user, I want to be able to edit my products.
-  - When I click on my product:
-    - I would like to be able to edit my product's name, description, price, category, and discount via an edit-product form.
+  - When I click on `edit` in `shop manager`:
+    - I would like to be able to edit the selected product's name, description, price, and category via an edit-product form.
       - So that I can update my products' data.
 
 ### Delete Product
 - As a logged in and authorized user, I want to be able to delete my products.
-  - When I click on my product:
-    - I would like to be able to delete my product.
+  - When I click on `delete` in shop manager:
+    - I would like to be able to delete the selected product.
       - So that I can remove products from my shop.
+    - I would like to confirm deletion of a product before it is delete.
+      - So I can avoid accidental deletions of products.
 
-## Cart/Purchases
+## Cart
 ### View Cart
-- As a logged in user, I want to be able to view the products in my cart.
+- As a user, I want to be able to view the products in my cart.
   - When I am on the homepage:
-    - I would like to be able to click on the cart icon and be directed to `/user/:userId/cart`
+    - I would like to be able to click on the cart icon and be directed to `/cart`
       - So I can view all the products in my cart.
 
 ### Add Products to Cart
-- As a logged in user, I want to be able to add products to my cart.
+- As a registered or unregistered user, I want to be able to add items to my cart.
   - When I am browsing through products.
     - I would like to be able to add products to my cart.
       - So that I can choose products to purchase.
 
 ### Edit Products in Cart
-- As a logged in user, I want to be able to edit my cart to change the products about to be purchased.
+- As a registered or unregistered user, I want to be able to edit my cart to change the products about to be purchased.
   - When I click on my cart:
     - I would like to be able to edit the quantity of a product in my cart.
       - So that I can update my cart if I want to purchase more or less of a product.
 
 ### Delete Products from Cart
-- As a logged in and authorized user, I want to be able to delete products in my cart.
+- As a registered or unregistered user, I want to be able to delete products in my cart.
   - When I click on my cart:
     - I would like to be able to delete a product in my cart.
       - So that I can remove products from my cart if I no longer wish to purchase them.
 
+## Purchases
 ### Purchase Products in Cart
 - As a logged in and authorized user, I want to be able to checkout products in my cart.
   - When I click `checkout` in my cart:
@@ -79,9 +82,15 @@
 
 ### View Purchase History
 - As a logged in and authorized user, I want to be able to view my purchase history
-  - When I click `purchase history`:
+  - When I click on `purchases`:
     - I would like to be able to view all the purchases I have made.
       - So that I can review my purchases.
+
+### Delete Purchase
+- As a logged in and authorized user, I want to be able to delete items from my purchase
+  - When I click on `cancel order`:
+    - I would like to be able to cancel an order for an item.
+      - So that I can cancel purchases of products I no longer need.
 
 ## Review
 ### View Product Reviews
@@ -92,19 +101,19 @@
 
 ### Add Product Review
 - As a logged in and authorized user, I want to be able to add a review to a product I have purchased
-  - When I am on the `/products/:productId` page.
+  - When I am on the `purchases` page.
     - I would like to be able to complete an add-review form.
-      - So that I can provide proper feedback regarding a product.
+      - So that I can provide proper feedback regarding a product I have purchased.
 
 ### Edit Product Review
 - As a logged in and authorized user, I want to be able to edit my review on a product.
-  - When I click on `edit review` on `/products/:productId`.
+  - When I click on `edit review` under `purchases`.
     - I would like to be able to edit the description or stars of my review.
       - So that I can update my feedback regarding a product.
 
 ### Delete Product Review
 - As a logged in and authorized user, I want to be able to delete a review I have written.
-  - When I click on on `delete review` on `/products/:productId`.
+  - When I click on on `delete review` under `purchases`.
     - I would like to be able to delete my review.
       - So that I can remove a product review if necessary.
 
