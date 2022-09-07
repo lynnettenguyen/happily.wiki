@@ -119,9 +119,9 @@
 
 ## Search
 ## Search via Category
-- As a registered or unregistered user, I want to be able to search product by category.
+- As a registered or unregistered user, I want to be able to browse products by category.
   - When I click on a category listed on the homepage.
-    - I would like to be redirected to `:category/products`.
+    - I would like to be redirected to `/featured/:category/`.
       - So that I can narrow my search for a product via categories.
 
 ## Search via Keywords
