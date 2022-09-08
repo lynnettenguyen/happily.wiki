@@ -14,6 +14,9 @@
 - Logged in users can list new products to sell. New products will appear on the site as well as under the user's shop manager.
 ![](https://user-images.githubusercontent.com/98368183/189037556-5e7a4281-7a92-4b96-9866-bf7343804544.png)
 
+- Logged in users can upload up to four photos per product listing; images will be stored on AWS S3
+![](https://user-images.githubusercontent.com/98368183/189039129-51ef2d27-9f05-4b52-a941-37d56b1bff61.png)
+
 - Logged in users can edit their products' listing, including title, category, price, and description.
 ![](https://user-images.githubusercontent.com/98368183/189037656-66903f51-abdd-4926-ac1a-48c45b78e25a.png)
 
