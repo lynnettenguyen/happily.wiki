@@ -67,7 +67,9 @@
 
 ### Search
 - All users can search by keyword to filter products
-- All users can search by category to filter products
+![Keyword](https://user-images.githubusercontent.com/98368183/189196791-a7d8ef82-496f-4397-acd6-24cfb1b4c179.png)
+![Search](https://user-images.githubusercontent.com/98368183/189197014-c0a83da7-9124-4261-b98c-5b92034bc700.png)
 
+- All users can search by category to filter products
 ![](https://user-images.githubusercontent.com/98368183/189038768-e1ef1836-88bb-4b26-9712-58e45477233e.png)
 
