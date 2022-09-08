@@ -12,7 +12,7 @@
 ### Products 
 - All users can view products
 
-![](https://user-images.githubusercontent.com/98368183/189037337-0a8bf86e-35e6-483a-af09-e7f49630c44c.png)
+![](https://user-images.githubusercontent.com/98368183/189201528-d1a2c64e-fba3-4d2d-a610-489cf8bb7364.png)
 
 - Logged in users can list new products to sell. New products will appear on the site as well as under the user's shop manager
 
@@ -28,21 +28,22 @@
 
 - Logged in users can remove products from their shop through their shop manager
 
-![](https://user-images.githubusercontent.com/98368183/189037797-9b7fda25-757b-4b93-b7cc-71f63185ba9f.png)
+![](https://user-images.githubusercontent.com/98368183/189199930-b8544b2a-f421-49e4-936a-84639718c605.png)
 
 ### Cart
-- All users can view the products and edit the quantity of products in their cart. Reducing a product's quantity to zero will automatically remove the item from the cart
-
-![](https://user-images.githubusercontent.com/98368183/189037848-a14997da-9c1f-4bb1-92fa-fd35532d17d7.png)
-
 - All users can add products to their cart
 
-![](https://user-images.githubusercontent.com/98368183/189037936-a52c6cd7-da7f-42c8-bc07-7ff466de4a0c.png)
+![](https://user-images.githubusercontent.com/98368183/189201888-6661114c-6b0f-4529-8f37-015f4cafcaa6.png)
+
+- All users can view the products and edit the quantity of products in their cart. Reducing a product's quantity to zero will automatically remove the item from the cart
+
+![](https://user-images.githubusercontent.com/98368183/189202020-609d1819-250b-45a2-9c7b-784f8b8da445.png)
 
 ### Purchases
 - Logged in users can checkout their cart and view their purchase history. If a user is not logged in and tries to checkout their cart, they will be prompted to log in or register an account
 
-![](https://user-images.githubusercontent.com/98368183/189038250-78002e98-89a2-4532-a734-5ae8aa83cb8f.png)
+![](https://user-images.githubusercontent.com/98368183/189202335-c119cbd7-a005-445d-a8f7-f3cd9ac37578.png)
+
 
 - Logged in users can cancel purchases
 
@@ -73,5 +74,6 @@
 
 - All users can search by category to filter products
 
-![](https://user-images.githubusercontent.com/98368183/189038768-e1ef1836-88bb-4b26-9712-58e45477233e.png)
+![](https://user-images.githubusercontent.com/98368183/189199302-7ddbc5ff-982f-4745-97ce-7d8abb970ef3.png)
+
 
