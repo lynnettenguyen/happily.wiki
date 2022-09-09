@@ -1,2 +1,2 @@
 ### Happily Database Schema
-![DBSchema_4](https://user-images.githubusercontent.com/98368183/188948199-eda315e2-2dc8-4a9d-940e-0c2f9f971e54.png)
+![DBSchema_5](https://user-images.githubusercontent.com/98368183/189386546-0340989e-d550-4967-a598-91f224b1f483.png)
