@@ -28,7 +28,8 @@
 
 - Logged in users can remove products from their shop through their shop manager
 
-![](https://user-images.githubusercontent.com/98368183/189199930-b8544b2a-f421-49e4-936a-84639718c605.png)
+![](https://user-images.githubusercontent.com/98368183/189550640-680ef423-57e9-4e7c-afd3-3b4880fe91e9.png)
+![](https://user-images.githubusercontent.com/98368183/189550648-6b488c07-0784-4668-80a7-a752d6a62038.png)
 
 ### Cart
 - All users can add products to their cart
@@ -37,7 +38,8 @@
 
 - All users can view the products and edit the quantity of products in their cart. Reducing a product's quantity to zero will automatically remove the item from the cart
 
-![](https://user-images.githubusercontent.com/98368183/189202020-609d1819-250b-45a2-9c7b-784f8b8da445.png)
+![](https://user-images.githubusercontent.com/98368183/189550694-cf948fb6-b5a9-4333-9081-86efc6695905.png)
+
 
 ### Purchases
 - Logged in users can checkout their cart and view their purchase history. If a user is not logged in and tries to checkout their cart, they will be prompted to log in or register an account
@@ -70,10 +72,11 @@
 - All users can search by keyword to filter products
 
 ![Keyword](https://user-images.githubusercontent.com/98368183/189196791-a7d8ef82-496f-4397-acd6-24cfb1b4c179.png)
-![Search](https://user-images.githubusercontent.com/98368183/189197014-c0a83da7-9124-4261-b98c-5b92034bc700.png)
+![Search](https://user-images.githubusercontent.com/98368183/189550718-6587306f-3723-44ee-9313-0ab8f2d7674d.png)
 
 - All users can search by category to filter products
 
-![](https://user-images.githubusercontent.com/98368183/189199302-7ddbc5ff-982f-4745-97ce-7d8abb970ef3.png)
+![](https://user-images.githubusercontent.com/98368183/189550715-bffbb20d-0251-4841-a83a-ee446c01fd3a.png)
+
 
 
