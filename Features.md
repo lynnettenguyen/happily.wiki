@@ -31,6 +31,18 @@
 ![](https://user-images.githubusercontent.com/98368183/189550640-680ef423-57e9-4e7c-afd3-3b4880fe91e9.png)
 ![](https://user-images.githubusercontent.com/98368183/189550648-6b488c07-0784-4668-80a7-a752d6a62038.png)
 
+### Shop
+
+- Shop owners can view products in their shop and edit shop details, including name, title, and location
+
+![](https://user-images.githubusercontent.com/98368183/194156585-f0db8ee9-503e-48e7-9df4-145fb9d6832a.png)
+![](https://user-images.githubusercontent.com/98368183/194156947-e752bdf5-5f14-4cfe-bab7-26fe5a7f3c41.png)
+
+- All users can view products by shop
+
+![](https://user-images.githubusercontent.com/98368183/194157192-781cb50d-ffa5-4ad4-9806-5c0a644102ff.png)
+![](https://user-images.githubusercontent.com/98368183/194157201-f2c28d04-8e30-4500-bbe1-f837b552e666.png)
+
 ### Cart
 - All users can add products to their cart
 
